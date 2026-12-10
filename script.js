@@ -365,3 +365,26 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         }
     });
 });
+
+// ---- Conversion tracking (sends to GA4 once the gtag snippet is added) ----
+function trackEvent(name, params = {}) {
+    try {
+        if (typeof window.gtag === 'function') window.gtag('event', name, params);
+        (window.dataLayer = window.dataLayer || []).push({ event: name, ...params });
+    } catch (_) { /* never break the page for analytics */ }
+}
+document.addEventListener('click', (e) => {
+    const a = e.target.closest('a');
+    if (!a) return;
+    const href = a.getAttribute('href') || '';
+    if (href.startsWith('tel:')) trackEvent('click_call', { link_url: href });
+    else if (href.includes('wa.me')) trackEvent('click_whatsapp', { link_url: href });
+    else if (href.includes('maps.google')) trackEvent('click_directions', { link_url: href });
+    else if (href.includes('instagram.com')) trackEvent('click_instagram', { link_url: href });
+    else if (a.matches('.nav-cta, .mobile-book-btn, #heroBookBtn, .footer-book-btn')) trackEvent('open_booking', { location: a.id || a.className });
+});
+if (typeof bookingForm !== 'undefined' && bookingForm) {
+    bookingForm.addEventListener('submit', () => {
+        trackEvent('generate_lead', { method: 'whatsapp_booking', sport: (typeof selectedSport !== 'undefined' && selectedSport) || 'unspecified' });
+    });
+}
