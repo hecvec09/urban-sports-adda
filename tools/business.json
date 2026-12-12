@@ -1,0 +1,114 @@
+{
+ "@context": "https://schema.org",
+ "@type": [
+  "SportsActivityLocation",
+  "LocalBusiness"
+ ],
+ "@id": "https://www.urbansportsadda.com/#business",
+ "name": "Urban Sports Adda",
+ "url": "https://www.urbansportsadda.com/",
+ "logo": "https://www.urbansportsadda.com/assets/images/urban-sports-adda-logo.jpg",
+ "image": [
+  "https://www.urbansportsadda.com/assets/images/cricket.jpeg",
+  "https://www.urbansportsadda.com/assets/images/pickleball.jpg",
+  "https://www.urbansportsadda.com/assets/images/rc-racing.jpeg"
+ ],
+ "description": "Multi-sport arena in Sector 63A, Gurugram with 360° box cricket, football, badminton, pickleball, RC car racing, paddleball, basketball and an in-house café. Open 7 days; corporate events and birthday parties.",
+ "telephone": "+91-9999575042",
+ "email": "urbansportsadda@gmail.com",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Near AIPL Joy Square, Sector-63A, Kadarpur",
+  "addressLocality": "Gurugram",
+  "addressRegion": "Haryana",
+  "postalCode": "122098",
+  "addressCountry": "IN"
+ },
+ "hasMap": "https://maps.google.com/?cid=16852166316088139731",
+ "areaServed": [
+  "Gurugram",
+  "Golf Course Extension Road",
+  "Sector 63A",
+  "Sector 62",
+  "Sector 65",
+  "Sector 66",
+  "Sector 58"
+ ],
+ "sameAs": [
+  "https://www.instagram.com/urbansportsadda.gurugram/",
+  "https://maps.google.com/?cid=16852166316088139731"
+ ],
+ "amenityFeature": [
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "360° Box Cricket",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Football Turf",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Badminton Court",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Pickleball Court",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "RC Car Racing Track",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Paddleball",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Basketball Court",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "In-house Café",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Parking",
+   "value": true
+  },
+  {
+   "@type": "LocationFeatureSpecification",
+   "name": "Floodlights",
+   "value": true
+  }
+ ],
+ "potentialAction": {
+  "@type": "ReserveAction",
+  "target": "https://wa.me/919999575042",
+  "name": "Book a slot on WhatsApp"
+ },
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ],
+   "opens": "06:00",
+   "closes": "23:00"
+  }
+ ]
+}

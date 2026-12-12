@@ -5,12 +5,12 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+          "value": "public, max-age=31536000, stale-while-revalidate=86400"
         }
       ]
     },
     {
-      "source": "/(.*)\\.(css|js)",
+      "source": "/site.js",
       "headers": [
         {
           "key": "Cache-Control",
@@ -24,6 +24,10 @@
         {
           "key": "X-Content-Type-Options",
           "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
         }
       ]
     }
@@ -45,6 +49,56 @@
     {
       "source": "/index.html",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/cricket.jpeg",
+      "destination": "/assets/img/cricket-960.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/pickleball.jpg",
+      "destination": "/assets/img/pickleball-816.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/rc-racing.jpeg",
+      "destination": "/assets/img/rc-racing-960.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/basketball.jpeg",
+      "destination": "/assets/img/basketball-960.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/hero-poster.jpg",
+      "destination": "/assets/img/hero-poster-960.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/irfan-pathan.jpg",
+      "destination": "/assets/img/irfan-pathan-480.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/urban-sports-adda-logo.jpg",
+      "destination": "/assets/img/logo-960.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/paddleball.jpg",
+      "destination": "/assets/img/hero-poster-960.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/hero-video.mp4",
+      "destination": "/assets/video/hero-960.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/irfan-pathan.mp4",
+      "destination": "/assets/video/irfan-pathan.mp4",
       "permanent": true
     }
   ]
