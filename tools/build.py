@@ -284,7 +284,7 @@ def home():
         ("Fresh juices", "Cold-pressed energy"), ("Protein shakes", "After the game"), ("Cold coffee", "Chilled and creamy"), ("Desserts", "For the winners")])
     out = head(title, desc, SITE + "/", SITE + "/assets/img/cricket-960.jpg", schema, pre)
     out += f"""<section class="hero" style="padding:0"><div class="hero-media">{hero_img}
-<video muted loop playsinline preload="none" aria-hidden="true" data-src="/assets/video/hero-960.mp4" data-src-sm="/assets/video/hero-640.mp4"></video></div>
+<video muted loop playsinline preload="none" aria-hidden="true" data-src="/assets/video/hero-irfan-960.mp4" data-src-sm="/assets/video/hero-irfan-640.mp4"></video></div>
 <div class="wrap">
 <h1 class="display"><span class="tape-line"><span class="tape">Seven sports.</span></span><span class="tape-line"><span class="tape">One adda.</span></span></h1>
 <p class="lead">Box cricket, pickleball, football, badminton, basketball, paddleball and RC car racing near AIPL Joy Square, Sector 63A, Gurugram.</p>
