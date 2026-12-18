@@ -177,4 +177,4 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .chips a:hover{border-color:var(--yellow);color:var(--yellow)}
 @media (max-width:860px){.foot{padding-bottom:110px}}
 @media (max-width:520px){.display{font-stretch:108%}.hero h1{font-size:40px}.page-hero h1{font-size:38px}h2.display{font-size:32px}}
-.dock .btn{white-space:nowrap}
+.dock .btn{white-space:nowrap}.hero::after{background:linear-gradient(90deg,rgba(0,0,0,.8) 0%,rgba(0,0,0,.5) 30%,rgba(0,0,0,0) 58%),linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.9) 100%)}.hero h1{font-size:clamp(34px,4.2vw,58px)}.hero h1,.hero .lead,.hero .btns{max-width:560px}.hero .lead{font-size:17px;margin:16px 0 22px}.hero .wrap{padding-bottom:40px}.hero .facts{margin-top:26px}@media (max-width:860px){.hero::after{background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.1) 30%,rgba(0,0,0,.8) 68%,#000 100%)}}@media (max-width:520px){.hero h1{font-size:31px}.hero .lead{font-size:16px}}
