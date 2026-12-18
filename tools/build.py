@@ -236,6 +236,8 @@ def service_page(p):
     others = "".join(f'<li><a href="/{o["slug"]}">{e(o["nav"])}</a></li>' for o in PAGES if o is not p)
     pre = '<link rel="preload" as="image" type="image/webp" imagesrcset="' + ", ".join(f"/assets/img/{p['img']}-{x}.webp {x}w" for x in ws) + '" imagesizes="100vw">\n'
     out = head(p["title"], p["desc"], url, f"{SITE}/assets/img/{p['img']}-{max(ws)}.jpg", schema, pre)
+    if p["slug"] == "birthday-party-venue-gurugram":
+        img = '<video class="bvid" autoplay muted loop playsinline preload="metadata" poster="/assets/img/birthday-poster.jpg" aria-label="Kids birthday party at Urban Sports Adda, Gurugram"><source src="/assets/video/birthday-party.mp4" type="video/mp4"></video>'
     out += f"""<section class="page-hero">{img}<div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / {e(p['nav'])}</nav>
 <h1 class="display">{tape(p['h1'])}</h1>
@@ -306,7 +308,7 @@ def home():
 <article class="offer">{pic('cricket', 'Corporate team at Urban Sports Adda', widths=(480, 960), sizes='(max-width:820px) 100vw, 560px', w=960, h=540)}<div class="in"><h3>Corporate team outings</h3>
 <ul><li>Box cricket and football tournaments, run end to end</li><li>Seven sports for mixed groups and skill levels</li><li>Meals and drinks for the whole team</li></ul>
 <div class="btns"><button class="btn btn-y" data-book="Corporate event">Plan an outing</button><a class="btn btn-o" href="/corporate-events-gurugram">Details</a></div></div></article>
-<article class="offer">{pic('rc-racing', 'RC car racing track for birthday parties at Urban Sports Adda', widths=(480, 960), sizes='(max-width:820px) 100vw, 560px', w=960, h=540)}<div class="in"><h3>Birthday parties</h3>
+<article class="offer"><video class="bvid" autoplay muted loop playsinline preload="metadata" poster="/assets/img/birthday-poster.jpg" aria-label="Birthday party at Urban Sports Adda"><source src="/assets/video/birthday-party.mp4" type="video/mp4"></video><div class="in"><h3>Birthday parties</h3>
 <ul><li>RC car racing, box cricket and basketball</li><li>For kids, teens and adults</li><li>Pizzas, burgers and shakes for the guests</li></ul>
 <div class="btns"><button class="btn btn-y" data-book="Birthday party">Plan a party</button><a class="btn btn-o" href="/birthday-party-venue-gurugram">Details</a></div></div></article>
 </div></div></section>
