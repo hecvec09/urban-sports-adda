@@ -125,7 +125,7 @@ PAGES = [
   intro="Our round, fully netted box means every shot is in play — no fetching the ball, no dead overs. Floodlit for night games, with a café and parking on site.",
   points=[("Hit in every direction", "The 360° round box keeps the ball in play from every angle, so matches stay fast and high-scoring."),
           ("Night matches", "Floodlights for after-work games, open until 11 PM every day."),
-          ("Champions have played here", "Former India all-rounder Irfan Pathan has played at Urban Sports Adda."),
+          ("A visit from Irfan Pathan", "Former India all-rounder Irfan Pathan visited Urban Sports Adda. We were honoured to host him."),
           ("Café between innings", "Burgers, wraps, shakes and cold coffee at the in-house Urban Café.")],
   faqs=[("Where can I play box cricket near Golf Course Extension Road?", "Urban Sports Adda is near AIPL Joy Square, Sector-63A, Kadarpur, Gurugram — just off Golf Course Extension Road and close to Sectors 58, 62, 65 and 66."),
         ("What are the box cricket timings?", "We are open every day from 6:00 AM to 11:00 PM."),
@@ -314,8 +314,8 @@ def home():
 <section id="star"><div class="wrap star">
 <div class="star-media">{pic('irfan-pathan', 'Irfan Pathan at Urban Sports Adda', widths=(480,), sizes='380px', w=480, h=853)}
 <button class="play" data-video="/assets/video/irfan-pathan.mp4">{I['play']}Watch the visit</button></div>
-<div><h2 class="display">{tape(['Irfan Pathan', 'played here'])}</h2>
-<p class="lead" style="margin-top:22px">The former India all-rounder came down to the Adda to play on our box. Same turf, same floodlights you book.</p>
+<div><h2 class="display">{tape(['Irfan Pathan', 'visited the Adda'])}</h2>
+<p class="lead" style="margin-top:22px">The former India all-rounder dropped by to see the Adda for himself. We were honoured to host him.</p>
 <ul class="numbers"><li><b>301</b><span>international wickets</span></li><li><b>2,821</b><span>international runs</span></li><li><b>173</b><span>international matches</span></li></ul></div>
 </div></section>
 
